@@ -2,6 +2,7 @@ Welcome to the how-to-solve-NLP wiki!
 
 Resources:
 * [Glossary of ⚙ Tools | ⚙ Publications | ☶ SOTA | ⚛ Services](https://github.com/magizbox/underthesea/wiki/English-NLP-Services#named-entity-recognition)
+* [How to solve 90% of NLP problems: a step-by-step guide](https://blog.insightdatascience.com/how-to-solve-90-of-nlp-problems-a-step-by-step-guide-fda605278e4e)
 
 Tools:
 * [Spacy](https://spacy.io/)
