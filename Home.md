@@ -11,8 +11,17 @@ Interactive Visualizations:
 * [Interact with high dimensional representation of words and images](http://projector.tensorflow.org/)
 * [Interact with attention mechanisms in RNNs](https://distill.pub/2016/augmented-rnns/)
 
-Tools:
-* [Spacy](https://spacy.io/)
+Libraries:
+* [spacy](https://spacy.io/) - Industrial-Strength Natural Language Processing (2015) _python_
+* [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) - Natural language software by Stanford NLP (2010) _java_
+* [polyglot](http://polyglot.readthedocs.io/en/latest/) - Multilingual text (NLP) processing toolkit (Al-Rfou 2014) _python_
+* [gensim](https://radimrehurek.com/gensim/) - Topic modelling for humans (2009) _python_
+
+Hard Problems (Despite the hype) (No out of the box solution):
+* Chat Bots
+* Word Normalization
+* 
 
 Resources:
 * [Glossary of ⚙ Tools | ⚙ Publications | ☶ SOTA | ⚛ Services](https://github.com/magizbox/underthesea/wiki/English-NLP-Services#named-entity-recognition)
+* [Python NLP Libraries](https://elitedatascience.com/python-nlp-libraries)
