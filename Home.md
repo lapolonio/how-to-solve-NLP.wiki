@@ -17,6 +17,9 @@ Libraries:
 * [polyglot](http://polyglot.readthedocs.io/en/latest/) - Multilingual text (NLP) processing toolkit (Al-Rfou 2014) _python_
 * [gensim](https://radimrehurek.com/gensim/) - Topic modelling for humans (2009) _python_
 
+Spacy:
+* [Demos](https://explosion.ai/demos/)
+
 Hard Problems (Despite the hype) (No out of the box solution):
 * Chat Bots
 * Word Normalization
@@ -25,3 +28,5 @@ Hard Problems (Despite the hype) (No out of the box solution):
 Resources:
 * [Glossary of ⚙ Tools | ⚙ Publications | ☶ SOTA | ⚛ Services](https://github.com/magizbox/underthesea/wiki/English-NLP-Services#named-entity-recognition)
 * [Python NLP Libraries](https://elitedatascience.com/python-nlp-libraries)
+* [Spacy Benchmarks](https://spacy.io/usage/facts-figures)
+
