@@ -26,8 +26,10 @@ Spacy:
 
 Hard Problems (Despite the hype) (No out of the box solution):
 * Chat Bots
-* Word Normalization
-* 
+* Question and Answering
+* Summarization
+* Story Generation
+* Fact Checking
 
 Resources:
 * [Glossary of ⚙ Tools | ⚙ Publications | ☶ SOTA | ⚛ Services](https://github.com/magizbox/underthesea/wiki/English-NLP-Services#named-entity-recognition)
