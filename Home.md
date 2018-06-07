@@ -21,6 +21,8 @@ Libraries:
 
 Spacy:
 * [Demos](https://explosion.ai/demos/)
+* [Visualizations](https://spacy.io/usage/visualizers)
+* [Examples](https://spacy.io/usage/examples)
 
 Hard Problems (Despite the hype) (No out of the box solution):
 * Chat Bots
