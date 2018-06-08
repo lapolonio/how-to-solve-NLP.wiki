@@ -18,6 +18,7 @@ Libraries:
 * [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) - Natural language software by Stanford NLP (2010) _java_
 * [polyglot](http://polyglot.readthedocs.io/en/latest/) - Multilingual text (NLP) processing toolkit (Al-Rfou 2014) _python_
 * [gensim](https://radimrehurek.com/gensim/) - Topic modelling for humans (2009) _python_
+* [fasttext](https://fasttext.cc/) - Library for efficient text classification and representation learning
 
 Spacy:
 * [Demos](https://explosion.ai/demos/)
