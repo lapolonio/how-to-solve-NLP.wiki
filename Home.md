@@ -37,3 +37,6 @@ Resources:
 * [Python NLP Libraries](https://elitedatascience.com/python-nlp-libraries)
 * [Spacy Benchmarks](https://spacy.io/usage/facts-figures)
 
+Recent Trends in Deep Learning Based Natural Language Processing
+https://arxiv.org/pdf/1708.02709v5.pdf
+
